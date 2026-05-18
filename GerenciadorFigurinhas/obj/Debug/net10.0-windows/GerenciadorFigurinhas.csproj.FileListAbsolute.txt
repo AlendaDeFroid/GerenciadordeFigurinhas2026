@@ -1,0 +1,15 @@
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\bin\Debug\net10.0-windows\Imagens\bg_copa_2026.png
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\bin\Debug\net10.0-windows\GerenciadorFigurinhas.exe
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\bin\Debug\net10.0-windows\GerenciadorFigurinhas.deps.json
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\bin\Debug\net10.0-windows\GerenciadorFigurinhas.runtimeconfig.json
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\bin\Debug\net10.0-windows\GerenciadorFigurinhas.dll
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\bin\Debug\net10.0-windows\GerenciadorFigurinhas.pdb
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\obj\Debug\net10.0-windows\GerenciadorFigurinhas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\obj\Debug\net10.0-windows\GerenciadorFigurinhas.AssemblyInfoInputs.cache
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\obj\Debug\net10.0-windows\GerenciadorFigurinhas.AssemblyInfo.cs
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\obj\Debug\net10.0-windows\GerenciadorFigurinhas.csproj.CoreCompileInputs.cache
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\obj\Debug\net10.0-windows\GerenciadorFigurinhas.dll
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\obj\Debug\net10.0-windows\refint\GerenciadorFigurinhas.dll
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\obj\Debug\net10.0-windows\GerenciadorFigurinhas.pdb
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\obj\Debug\net10.0-windows\GerenciadorFigurinhas.genruntimeconfig.cache
+C:\Users\Dener Eduardo\Documents\Projetos em Antigravity\Atividade - Figurinha\GerenciadorFigurinhas\obj\Debug\net10.0-windows\ref\GerenciadorFigurinhas.dll
